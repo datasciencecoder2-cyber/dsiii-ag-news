@@ -1,0 +1,36 @@
+{
+  "dataset": "AG News",
+  "torch": "2.10.0+cpu",
+  "device": "cpu",
+  "seed": 42,
+  "learning_rate": 0.001,
+  "epochs": 6,
+  "batch_size": 256,
+  "features": 10000,
+  "max_features": 10000,
+  "hidden_dim": 64,
+  "optimizer": "Adam",
+  "loss": "CrossEntropyLoss",
+  "test_used": false,
+  "train_size": 96000,
+  "val_size": 24000,
+  "classes": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci/Tech"
+  ],
+  "train_counts": [
+    24000,
+    24000,
+    24000,
+    24000
+  ],
+  "val_counts": [
+    6000,
+    6000,
+    6000,
+    6000
+  ],
+  "dataset_sha256": "76a0a2d2f92b286371fe4d4044640910a04a803fdd2538e0f3f29a5c6f6b672e"
+}

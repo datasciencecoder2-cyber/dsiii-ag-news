@@ -1,0 +1,71 @@
+{
+  "dataset": "AG News - muestra oficial Coderhouse",
+  "hashes": {
+    "train": "923ca3cb5bf0537e1d15b01840c762092cddfae7e1a48af0faa5b10b0812fe71",
+    "test": "f71b40d115917ee508a84377aa35c08986d4b435e633b922214476ee1e9fd2ea"
+  },
+  "train_size": 8000,
+  "test_size": 2000,
+  "classes": [
+    "World",
+    "Sports",
+    "Business",
+    "Sci_Tech"
+  ],
+  "train_counts": {
+    "Sci_Tech": 2000,
+    "Business": 2000,
+    "Sports": 2000,
+    "World": 2000
+  },
+  "test_counts": {
+    "World": 500,
+    "Business": 500,
+    "Sports": 500,
+    "Sci_Tech": 500
+  },
+  "exact_overlap": 0,
+  "preprocessing": "M2 V2",
+  "train_tokens": 186034,
+  "train_preprocessed_vocab": 17085,
+  "seed": 42,
+  "cv_folds": 5,
+  "selection_metric": "f1_macro",
+  "winner": {
+    "experiment": "E04",
+    "max_features": 10000,
+    "ngram_range": "1,2",
+    "f1_macro_mean": 0.8861631204995376,
+    "f1_macro_std": 0.00894677713884555,
+    "accuracy_mean": 0.8864999999999998,
+    "accuracy_std": 0.008808731463723931,
+    "fold_1_f1": 0.8814478007551245,
+    "fold_1_accuracy": 0.881875,
+    "fold_2_f1": 0.88397675806922,
+    "fold_2_accuracy": 0.884375,
+    "fold_3_f1": 0.8870942611161324,
+    "fold_3_accuracy": 0.8875,
+    "fold_4_f1": 0.9024622746113433,
+    "fold_4_accuracy": 0.9025,
+    "fold_5_f1": 0.8758345079458678,
+    "fold_5_accuracy": 0.87625
+  },
+  "vocabulary_size": 10000,
+  "classifier": "LogisticRegression",
+  "C": 1.0,
+  "solver": "lbfgs",
+  "max_iter": 1000,
+  "iterations": [
+    38
+  ],
+  "python": "3.14.7",
+  "spacy": "3.8.21",
+  "spacy_model": "3.8.0",
+  "sklearn": "1.10.0",
+  "pandas": "3.1.2",
+  "numpy": "2.5.5",
+  "matplotlib": "3.11.2",
+  "test_used_for_selection": false,
+  "accuracy": 0.8915,
+  "f1_macro": 0.8914624187331492
+}

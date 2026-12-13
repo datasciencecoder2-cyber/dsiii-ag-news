@@ -113,8 +113,3 @@ hiperparámetros ni evaluación sobre el test oficial.
 ## Alcance
 
 Esta entrega se limita a la línea base y el ciclo de entrenamiento. No incluye evaluación final, ajuste fino, modelos generativos ni despliegue. No se incluyen noticias brutas en el repositorio.
-
-
-## Checkpoint 03 - TF-IDF
-
-[Preentrega 3](checkpoint_03/README.md) | [Resultados](checkpoint_03/reports/RESULTADOS.md).
